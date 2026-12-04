@@ -1,0 +1,22 @@
+{
+  "name": "rental-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "He thong TMDT Cho thue Thiet bi cong nghe & Do da ngoai (B2C Rental E-Commerce + O2O)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/shared && npm run build --workspace=packages/tracker && npm run build --workspace=apps/api && npm run build --workspace=apps/web && npm run build --workspace=apps/admin",
+    "test": "npm run test --workspace=packages/shared && npm run test --workspace=apps/api",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "db:migrate": "node db/scripts/run-sql.mjs",
+    "db:seed": "node db/seed/generate-seed.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

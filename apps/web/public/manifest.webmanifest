@@ -1,0 +1,16 @@
+{
+  "name": "TechCamp Staff PWA",
+  "short_name": "TechCamp Staff",
+  "description": "Ứng dụng quét QR nhận đơn, Barcode Serial và bàn giao thiết bị",
+  "start_url": "/staff/pwa",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f4c92",
+  "icons": [
+    {
+      "src": "/images/models/may-anh.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
